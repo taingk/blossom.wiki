@@ -35,3 +35,7 @@ La norme sera celle-ci : `fonctionnalité.tpl.html`
    - `front.tpl.html`
    - `back.tpl.html`
    - `home.tpl.html`
+
+## Fichier PHP côté serveur
+
+La norme sera celle-ci : `ClassName.class.php`
