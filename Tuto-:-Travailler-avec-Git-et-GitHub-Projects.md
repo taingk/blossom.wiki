@@ -18,6 +18,9 @@ Vous la faites et vous aurez juste a push normalement les prochaine fois ! *(Si 
 - **Pour la mettre sur la branche master**
    - Vous allez sur github, vous effectuez une PR (pull request) et je validerai. 
    - À savoir vous devez faire la pull request **quand** vous avez valider votre issue ! Donc vous pouvez push autant de fois que vous voulez, mais faites la PR **seulement** quand vous avez résolu une issue :slightly_smiling_face:
+   - `git checkout master`
+   - `git pull`
+   - Magie, vous avez votre développement sur master ! Plus qu'à refaire les memes étapes pour les prochains développements 
 
 Pour finir, vous **closez** l'issue et ça se deplacera tout seul dans la colonne **Done** ! GG 👍 
 
