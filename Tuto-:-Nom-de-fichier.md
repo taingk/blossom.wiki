@@ -36,6 +36,8 @@ La norme sera celle-ci : `fonctionnalité.tpl.html`
    - `back.tpl.html`
    - `home.tpl.html`
 
-## Fichier PHP (sauf fichier view)
+## Fichier PHP
 
 La norme sera celle-ci : `ClassName.class.php`
+
+*Ne s'applique pas aux fichiers views qui ont une extension pĥp*
