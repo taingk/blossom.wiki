@@ -12,7 +12,8 @@ La structure nous sert de `tag` pour mieux comprendre où fonctionne un fichier.
 La norme sera celle-ci : `fonctionnalité.css`
 
 Si le fichier est un template : `template.structure.css`
-Si le fichier est pour une view : `structure/template.css`
+Si le fichier est pour une view : `structure/view.css`
+Si le fichier est pour un module : `structure/module.css`
 
 Si le fichier est général tels que `grid.css` ou `adminBar.css`, on ne renseigne pas de structure.
 
