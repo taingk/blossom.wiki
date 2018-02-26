@@ -9,9 +9,10 @@ La structure nous sert de `tag` pour mieux comprendre où fonctionne un fichier.
 
 ## Fichier CSS
 
-La norme sera celle-ci : `fonctionnalité.structure.css`
+La norme sera celle-ci : `fonctionnalité.css`
 
 Si le fichier est un template : `template.structure.css`
+Si le fichier est pour une view : `structure/template.css`
 
 Si le fichier est général tels que `grid.css` ou `adminBar.css`, on ne renseigne pas de structure.
 
